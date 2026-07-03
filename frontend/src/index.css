@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #222;
+}
+
+.navbar {
+  background: #2f4157;
+  color: white;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar-title { font-size: 1.2rem; }
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.navbar-links a:hover { text-decoration: underline; }
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.page h1 { margin-bottom: 8px; }
+
+/* Home summary */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.summary-card h2 { font-size: 2rem; }
+.summary-card.belum h2 { color: #e57373; }
+.summary-card.proses h2 { color: #ffb74d; }
+.summary-card.selesai h2 { color: #81c784; }
+.summary-card.total h2 { color: #2f4157; }
+
+.home-actions { margin-top: 24px; display: flex; gap: 12px; }
+
+/* Forms */
+.tugas-form, .mk-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px 0;
+  max-width: 500px;
+}
+
+.mk-form { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.mk-form input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+
+.tugas-form label { font-weight: 600; font-size: 0.9rem; margin-top: 6px; }
+.tugas-form input, .tugas-form textarea, .tugas-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.btn-submit {
+  background: #2f4157;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+}
+.btn-submit:hover { background: #1e2c3a; }
+.btn-secondary { background: #607d8b; }
+
+/* Filter bar */
+.filter-bar { display: flex; gap: 10px; margin: 16px 0; flex-wrap: wrap; }
+.filter-bar button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.filter-bar .filter-active { background: #2f4157; color: white; border-color: #2f4157; }
+
+/* Tugas Grid & Card */
+.tugas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.tugas-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.tugas-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.status-badge {
+  color: white;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.mata-kuliah-tag { color: #607d8b; font-size: 0.85rem; margin: 6px 0; }
+.deadline { font-size: 0.85rem; margin-bottom: 10px; }
+
+.tugas-card-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tugas-card-actions select {
+  padding: 6px; border-radius: 6px; border: 1px solid #ccc;
+}
+.btn-detail {
+  background: #eee; padding: 6px 12px; border-radius: 6px;
+  text-decoration: none; color: #222; font-size: 0.85rem;
+}
+.btn-delete {
+  background: #e57373; color: white; border: none;
+  padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
+}
+.btn-delete:hover { background: #d32f2f; }
+
+/* Table */
+.mk-table { width: 100%; border-collapse: collapse; margin-top: 16px; background: white; border-radius: 10px; overflow: hidden; }
+.mk-table th, .mk-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #eee; }
+.mk-table th { background: #2f4157; color: white; }
+
+.back-link { display: inline-block; margin-bottom: 16px; color: #2f4157; text-decoration: none; font-weight: 600; }
